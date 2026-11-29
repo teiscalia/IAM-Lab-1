@@ -11,3 +11,7 @@ App-Subnet 192.168.1.32/27
 DB-Subnet 192.168.1.64/27
 AD-Subnet 192.168.1.96/27 (for the Active Directory Server)
 
+Vm was then created in AD-Subnet
+Active Directory Domain Service role was configured for the server
+VM was promoted Active Directory
+Created a static IP for for Domain Controller
